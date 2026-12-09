@@ -17,3 +17,9 @@ While confirming full nativity is the highest standards for verifying full Apple
 1. Confirming full nativity via Activity Monitor and ensuring the game is at 64-bit hardware compatibility, and does not require Rosetta 2 translation layer (which will be obsoleted by macOS 28 release).
 2. Performing full benchmark on live hardware. Verifying smooth gameplay and if additional graphic tweaks are required on low-end hardware.
 3. Additional verification of plug-n-play hardware accessories, such as Steam Controller or DualSense controllers without additional tweaking via Steam control mapping.
+
+## Steam Curation Categories Definition:
+
+- **Recommended**: This game is fully Apple Silicon native.
+- **Informational**: This game is currently running through Rosetta 2 Translation Layer (which may become obsolete by macOS 28 releases); Developer stated future macOS release, or has temporarily rescinded macOS version due to technical difficulties.
+- **Not Recommended**: The game will not boot on Apple Silicon hardware due to still being stuck in 32-bit OSX version.
