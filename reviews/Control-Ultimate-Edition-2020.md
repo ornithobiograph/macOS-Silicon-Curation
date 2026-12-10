@@ -1,4 +1,4 @@
-# CONTROL: Ultimate Edition
+# CONTROL: Ultimate Edition (2020)
 
 <img width="3440" height="1440" alt="ControlMain" src="https://github.com/user-attachments/assets/00aef811-7b9c-4736-a200-2b98c89dd6cd" />
 
