@@ -26,4 +26,4 @@ While confirming full nativity is the highest standards for verifying full Apple
 
 ## Credits:
 
-The technical overview and performance graphics may be freely shared, provided proper credit is given to each contributor and links to the respected reviews within this GitHub repo are included. Steam, Steam Community & Steam Curator Program are trademarks and copyrights of Valve Corporation; the author does not claim ownership of Steam or its software.
+The technical overview and performance graphics may be freely shared, provided proper credit is given to each contributors and direct links to the respected reviews within this GitHub repo are included. Steam, Steam Community & Steam Curator Program are trademarks and copyrights of Valve Corporation; the author does not claim ownership of Steam or its software.
