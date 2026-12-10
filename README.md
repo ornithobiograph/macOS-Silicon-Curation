@@ -23,3 +23,7 @@ While confirming full nativity is the highest standards for verifying full Apple
 - **Recommended**: This game is fully Apple Silicon native.
 - **Informational**: This game is currently running through Rosetta 2 Translation Layer (which may become obsolete by macOS 28 releases); Developer stated future macOS release, or has temporarily rescinded macOS version due to technical difficulties.
 - **Not Recommended**: The game will not boot on Apple Silicon hardware due to still being stuck in 32-bit OSX version.
+
+## Credits:
+
+The technical overview and performance graphics may be freely shared, provided proper credit is given to each contributor and links to the respected reviews within this GitHub repo are included. Steam, Steam Community & Steam Curator Program are trademarks and copyrights of Valve Corporation; the author does not claim ownership of Steam or its software.
