@@ -41,3 +41,15 @@
 <img width="3440" height="1440" alt="Screenshot 2026-12-08 at 12 57 33 AM" src="https://github.com/user-attachments/assets/aba21066-b456-4339-a3bc-64e4ca089103" />
 
 <img width="3440" height="1440" alt="Screenshot 2026-12-08 at 11 28 37 PM" src="https://github.com/user-attachments/assets/65774ffb-58a8-4be3-8ae3-038635c8e1a9" />
+
+## Credits:
+
+Ornithobiography
+
+## CCs:
+
+This technical overview and performance graphics may be freely shared, provided proper credit is given to each contributors and direct links to the respected reviews within this GitHub repo are included. 
+
+Control is a game developed by Remedy Entertainment. All rights to Remedy Entertainment and its related intellectual property belong to their respective rights holders.
+
+Steam, Steam Community & Steam Curator Program are trademarks and copyrights of Valve Corporation; the author does not claim ownership of Steam or its software.
