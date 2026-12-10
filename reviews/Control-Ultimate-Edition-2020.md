@@ -44,7 +44,7 @@
 
 ## Credits:
 
-Ornithobiography
+Technical Overviews & Performance Analysis written by Ornithobiography.
 
 ## CCs:
 
